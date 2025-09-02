@@ -1,0 +1,40 @@
+# Python umumiy
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.manifest
+*.spec
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Logs
+*.log
+
+# Aiogram Bot data (agar faylga saqlayotgan bo‘lsangiz)
+*.session
+*.session-journal
+
+# IDE & Editor
+.idea/
+.vscode/
+*.swp
+*~
+.project
+.pydevproject
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Docker (agar ishlatayotgan bo‘lsangiz)
+*.pid
+*.seed
+*.pid.lock
